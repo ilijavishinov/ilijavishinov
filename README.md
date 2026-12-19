@@ -10,13 +10,13 @@ I've worked on projects in the following **industries**:
 
 <br>
   
-Contact me on LinekedIn or email.  
+<!-- Contact me on LinekedIn or email.  
 <p align="left">
    
    [![Linkedin Badge](https://img.shields.io/badge/-ilijavishinov-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/ilijav-ishinov/)](https://www.linkedin.com/in/ilija-vishinov/)
    [![Gmail Badge](https://img.shields.io/badge/-ilija.vishinov-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:ilija.vishinov@gmail.com)](mailto:ilija.vishinov@gmail.com)
    
-</p>
+</p> -->
 
 <!--
 <p align="left">
