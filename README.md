@@ -4,9 +4,9 @@
 
 
 
-**Data Scientist / Machine Learning, Deep Learning and AI Engineer** with **5 years of experience** in the AI field.
+**Data Scientist / Machine Learning and AI Engineer** with **8 years of experience** in the AI field.
 I've worked on projects in the following **industries**:
-* **Healthcare**, **Automotive**, **Software services**, **Marketing**, **Factory production**
+* **Banking**, **Insurance**, **Healthcare**, **Automotive**, **Software services**, **Marketing**, **Factory production**
 
 <br>
   
