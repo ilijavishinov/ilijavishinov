@@ -9,7 +9,9 @@ I've worked on projects in the following **industries**:
 * **Banking**, **Insurance**, **Healthcare**, **Automotive**, **Software services**, **Marketing**, **Factory production**
 
 <br>
-  
+
+Learning AI? Play with https://github.com/ilijavishinov/encyclopedia-ai
+
 <!-- Contact me on LinekedIn or email.  
 <p align="left">
    
